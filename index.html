@@ -166,6 +166,13 @@
       </span>
     </div>
 
+    <div style="display:flex; gap:0.75rem; flex-wrap:wrap; margin-top:1rem;">
+      <span class="tag tag-slo">SLO 4 — Statistical Techniques</span>
+      <span class="tag tag-slo">SLO 5 — Interpretation</span>
+      <span class="tag tag-time">⏱ 45–55 min</span>
+    </div>
+  </div>
+
   <!-- PROGRESS -->
   <div class="card" style="padding:1.25rem 2rem;">
     <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">
@@ -530,7 +537,7 @@ months_served|  <span class="hi">1.19</span>   0.840
 </main>
 
 <footer>
-  CRJU 5004 · Statistics for Criminal Justice<br>
+  CRJU 5004 · Statistics for Criminal Justice <br>
   Week 7 Engagement Activity
 </footer>
 
@@ -629,7 +636,7 @@ months_served|  <span class="hi">1.19</span>   0.840
     const fb = document.getElementById('pred-fb');
     if (aOk && t2Ok && t3Ok && t4Ok && yOk) {
       fb.className = 'feedback-msg correct';
-      fb.textContent = '✓ Correct. Ŷ = 68.214 + (−0.742 × 34) + (4.218 × 3) + (−0.183 × 28) = 68.214 − 25.228 + 12.654 − 5.124 = 50.52. This individual's predicted risk score is approximately 50.5 — just slightly above the sample mean of 48.3.';
+      fb.textContent = '✓ Correct. Ŷ = 68.214 + (−0.742 × 34) + (4.218 × 3) + (−0.183 × 28) = 68.214 − 25.228 + 12.654 − 5.124 = 50.52. This person\'s predicted risk score is approximately 50.5 — just slightly above the sample mean of 48.3.';
     } else if (!isNaN(aV) || !isNaN(t2V) || !isNaN(t3V) || !isNaN(t4V) || !isNaN(yV)) {
       fb.className = 'feedback-msg info';
       fb.textContent = 'Check your arithmetic for each term. Expected values: Term 2 = −0.742×34 = −25.228; Term 3 = 4.218×3 = 12.654; Term 4 = −0.183×28 = −5.124; Final Ŷ ≈ 50.52.';
